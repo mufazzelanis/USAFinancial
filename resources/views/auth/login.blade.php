@@ -1,6 +1,6 @@
 <x-guest-layout>
     <h1 class="text-xl font-extrabold text-navy-900">Welcome back</h1>
-    <p class="mt-1 text-sm text-slate-500">Log in to your FirstServe Accounting account.</p>
+    <p class="mt-1 text-sm text-slate-500">Log in to your {{ \App\Models\SiteSetting::get('company_name', 'FirstServe Accounting') }} account.</p>
 
     <x-auth-session-status class="mt-4" :status="session('status')" />
 
